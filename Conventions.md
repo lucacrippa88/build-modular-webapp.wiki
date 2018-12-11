@@ -1,3 +1,4 @@
+# Html classes
 List of classes needed to create pages, posts and post lists.
 
 * .put-subtitle-here: the subtitle of the post or page
@@ -23,3 +24,6 @@ List of classes needed to create pages, posts and post lists.
 * .put-view-here
 * .put-datetimes-here: space to add formatted event date and time list
 * .banner-top: banner on top of the page below the header with the image of the post as background
+
+# Customizations
+Search for "// CUSTOMIZE HERE ----" in functions.js to customize behaviour and features.
