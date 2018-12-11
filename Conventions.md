@@ -26,4 +26,4 @@ List of classes needed to create pages, posts and post lists.
 * `.banner-top`: banner on top of the page below the header with the image of the post as background
 
 # Customizations
-Search for `// CUSTOMIZE HERE ----` in functions.js to customize behaviour and features.
+Search for `// CUSTOMIZE HERE ----` in functions.js to customize behaviour and features as per inline comments.
