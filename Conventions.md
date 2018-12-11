@@ -22,3 +22,4 @@ List of classes needed to create pages, posts and post lists.
 * .put-updated-here: the timestamp of the last update of the post or page. If no updates are available, returns "-"
 * .put-view-here
 * .put-datetimes-here: space to add formatted event date and time list
+* .banner-top: banner on top of the page below the header with the image of the post as background
