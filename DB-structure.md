@@ -6,7 +6,7 @@
 
 `URL`: varchar(100)
 
-`PAGE`: varchar(100)
+`PAGE`: varchar(100) - values: true/false
 
 `MAINCONTENT`: text
 
@@ -18,12 +18,12 @@
 
 `SELECT2`: varchar(100)
 
-`CHECK1`: varchar(100)
+`CHECK1`: varchar(100) - values: true/false
 
-`CHECK2`: varchar(100)
+`CHECK2`: varchar(100) - values: true/false
 
-`CHECK3`: varchar(100)
+`CHECK3`: varchar(100) - values: true/false
 
-`PUBLIC`: varchar(100)
+`PUBLIC`: varchar(100) - values: true/false
 
-`TRASH`: varchar(100)
+`TRASH`: varchar(100) - values: true/false
