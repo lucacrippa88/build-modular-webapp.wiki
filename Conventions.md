@@ -25,5 +25,11 @@ List of classes needed to create pages, posts and post lists.
 * `.put-datetimes-here`: space to add formatted event date and time list
 * `.banner-top`: banner on top of the page below the header with the image of the post as background
 
+Important: add a index to the class to create the relative content. Examples:
+
+* `generatePage("url-of-the-page",0)` -> create the content "0" of the page, so rename `.put-title-here0`, `.put-text-here0` etc to fill html elements.
+* Increment the index if you want to fill different parts of the html with different pages.
+
+
 ## Customizations
 Search for `// CUSTOMIZE HERE ----` in functions.js to customize behaviour and features as per inline comments.
