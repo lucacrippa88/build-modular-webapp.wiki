@@ -1,0 +1,15 @@
+`ID`: int(11), auto_increment
+`POSTED`: timestamp (0000-00-00 00:00:00) 
+`UPDATED`: timestamp (0000-00-00 00:00:00) 
+`URL`: varchar(100)
+`PAGE`: varchar(100)
+`MAINCONTENT`: text
+`CHIPS1`: text
+`DATETIMES`: text
+`SELECT1`: varchar(100)
+`SELECT2`: varchar(100)
+`CHECK1`: varchar(100)
+`CHECK2`: varchar(100)
+`CHECK3`: varchar(100)
+`PUBLIC`: varchar(100)
+`TRASH`: varchar(100)
